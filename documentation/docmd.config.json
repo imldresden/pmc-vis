@@ -43,5 +43,65 @@
       "commitHistory": true,
       "maxCommits": 5
     }
-  }
+  },
+  "navigation": [
+    {
+      "title": "PMC-VIS",
+      "path": "/",
+      "icon": "home"
+    },
+    {
+      "title": "Quick Start",
+      "path": "/quick-start.md",
+      "icon": "rocket"
+    },
+    {
+      "title": "User",
+      "path": "/user/index.md",
+      "icon": "users",
+      "children": [
+        {
+          "title": "Installation",
+          "path": "/user/install.md"
+        },
+        {
+          "title": "Usage",
+          "path": "/user/usage.md"
+        }
+      ]
+    },
+    {
+      "title": "Developer",
+      "path": "/developer/index.md",
+      "icon": "file-text",
+      "children": [
+        {
+          "title": "FAQ",
+          "path": "/developer/FAQ.md"
+        },
+        {
+          "title": "Structure",
+          "path": "/developer/structure/index.md",
+          "children": [
+            {
+              "title": "Backend",
+              "path": "/developer/structure/backend.md"
+            },
+            {
+              "title": "Graph Explorer",
+              "path": "/developer/structure/graph-explorer.md"
+            },
+            {
+              "title": "Editor",
+              "path": "/developer/structure/editor.md"
+            },
+            {
+              "title": "Communication",
+              "path": "/developer/structure/communication.md"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
