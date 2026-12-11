@@ -4,7 +4,6 @@
   "src": "docs",
   "out": "site",
   "engine": "js",
-  "base": "/docs/",
   "layout": {
     "spa": true,
     "header": {
