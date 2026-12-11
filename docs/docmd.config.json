@@ -4,7 +4,7 @@
   "src": "docs",
   "out": "site",
   "engine": "js",
-  "base": "/documentation/",
+  "base": "/docs/",
   "layout": {
     "spa": true,
     "header": {
