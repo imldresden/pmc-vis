@@ -8,11 +8,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
-
-defaults:
-  run:
-    working-directory: ./docs
-
+    
 jobs:
   docs:
     runs-on: ubuntu-latest
@@ -28,13 +24,15 @@ jobs:
 
       - name: Install
         run: npm install @docmd/core
+        working-directory: ./docs
 
       - name: Build
         run: npx @docmd/core build
+        working-directory: ./docs
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ./site
+          path: ./docs/site
 
       - name: Deploy
         id: deploy
