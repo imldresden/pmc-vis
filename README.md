@@ -1,5 +1,8 @@
 ## **pmc-vis:** Interactive Visualization for Probabilistic Model Checking
 
+See [https://imldresden.github.io/pmc-vis/](https://imldresden.github.io/pmc-vis/) for more detailed documentation.
+
+
 ### Requirements
 1. Active Docker Daemon (min 2GB RAM, recommended 4+GB RAM)
 2. A chromium-based browser (e.g., Google Chrome)
