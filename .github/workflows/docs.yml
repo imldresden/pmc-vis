@@ -9,6 +9,10 @@ permissions:
   pages: write
   id-token: write
 
+defaults:
+  run:
+    working-directory: ./docs
+
 jobs:
   docs:
     runs-on: ubuntu-latest
